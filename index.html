@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Algoritma & Pemrograman - Python</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h2 class="sidebar-title">Materi</h2>
+    <nav>
+      <a href="#python">Python</a>
+      <a href="#tipe-data">Tipe Data</a>
+      <a href="#algoritma">Algoritma</a>
+      <a href="#flowchart">Flowchart</a>
+      <a href="#looping">Perulangan</a>
+      <a href="#percabangan">Percabangan</a>
+      <a href="#list">List</a>
+      <a href="#tuple">Tuple</a>
+      <a href="#string">String</a>
+      <a href="#comprehension">Comprehension</a>
+      <a href="#fungsi">Fungsi</a>
+      <a href="#dictionary">Dictionary</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+
+    <!-- JUDUL UTAMA HALAMAN -->
+    <header class="page-title">
+      <h1>Catatan Kuliah</h1>
+      <p>Zamah Sari Sawaluddin</p>
+      <p>250411100167</p>
+    </header>
+
+    <section id="python" class="section">
+      <h2>Python</h2>
+      <p>
+        Python adalah bahasa pemrograman tingkat tinggi yang dirancang
+        agar mudah dipelajari dan digunakan.  Python banyak digunakan dalam pengembangan web, data science,
+        kecerdasan buatan, dan otomasi.
+      </p>
+      <p>
+       Di dalam Python, Terdapat Variabel. Variabel adalah nama yang menyimpan data, tanpa perlu deklarasi tipe. Python menggunakan pengetikan dinamis (“dynamic typing”) tipe ditentukan berdasarkan nilai yang diberikan.
+      </p>
+    </section>
+
+    <section id="tipe-data" class="section">
+      <h2>Tipe Data</h2>
+      <p>
+        Jenis data yang digunakan dalam sebuah program untuk menentukan nilai apa yang bisa disimpan di dalam variabel serta bagaimana komputer akan mengolah nilai tersebut. Dengan adanya tipe data, Python bisa membedakan apakah sebuah data itu berupa angka, teks, kumpulan data, logika benar/salah, dan lain-lain.
+      </p>
+      <pre><code>x = 10
+y = "Python"</code></pre>
+    </section>
+
+    <section id="algoritma" class="section">
+      <h2>Algoritma</h2>
+      <p>
+        Algoritma adalah langkah-langkah logis dan sistematis
+        untuk menyelesaikan suatu masalah.
+      </p>
+    </section>
+
+    <section id="flowchart" class="section">
+      <h2>Flowchart</h2>
+      <p>
+        Flowchart merupakan gambaran visual dari algoritma
+        menggunakan simbol tertentu.
+      </p>
+    </section>
+
+    <section id="looping" class="section">
+      <h2>Perulangan (Looping)</h2>
+      <p>
+        Looping adalah proses menjalankan suatu blok kode secara berulang sampai kondisi tertentu terpenuhi. Loop berguna untuk menghemat penulisan kode ketika ada instruksi yang sama harus dilakukan berkali-kali.
+      </p>
+
+      <h3>For Loop</h3>
+      <pre><code>for i in range(5):
+    print(i)</code></pre>
+
+      <h3>While Loop</h3>
+      <pre><code>i = 0
+while i < 5:
+    print(i)
+    i += 1</code></pre>
+    </section>
+
+    <section id="percabangan" class="section">
+      <h2>Percabangan</h2>
+
+      <p>
+        if dan else adalah struktur percabangan di Python, digunakan untuk membuat program yang bisa menentukan keputusan berdasarkan kondisi. yang artinya, Program bisa memilih jalur tertentu jika suatu syarat terpenuhi, dan jalur lain jika tidak.
+      </p>
+
+      <pre><code>nilai = 80
+if nilai >= 75:
+    print("Lulus")
+else:
+    print("Tidak lulus")</code></pre>
+    </section>
+
+    <section id="list" class="section">
+      <h2>List</h2>
+      <p>
+        List merupakan struktur data dalam Python yang digunakan untuk menyimpan kumpulan elemen dalam satu variabel. Elemen-elemen di dalam list memiliki urutan tetap (ordered) dan dapat diubah (mutable).
+      </p>
+      <pre><code>buah = ["apel", "mangga", "jeruk"]
+buah.append("pisang")</code></pre>
+    </section>
+
+    <section id="tuple" class="section">
+      <h2>Tuple</h2>
+      <p>
+        Tuple merupakan struktur data dalam Python yang digunakan untuk menyimpan kumpulan elemen yang bersifat tetap. Tuple memiliki urutan elemen yang tersusun (ordered), tetapi bersifat immutable, sehingga isi di dalamnya tidak dapat diubah setelah dibuat.
+      </p>
+      <pre><code>angka = (1, 2, 3)</code></pre>
+    </section>
+
+    <section id="string" class="section">
+      <h2>String</h2>
+      <p>
+        String merupakan tipe data yang digunakan untuk merepresentasikan dan menyimpan teks atau urutan karakter. Karakter yang membentuk string dapat berupa huruf, angka, simbol, tanda baca, maupun spasi. Dalam bahasa pemrograman seperti Python, string ditulis dengan mengapit teks menggunakan tanda kutip tunggal ('...') atau ganda ("..."). Untuk teks yang terdiri atas beberapa baris, digunakan tanda kutip tiga ('''...''' atau """...""").
+      </p>
+      <pre><code>teks = "python"
+print(teks.upper())</code></pre>
+    </section>
+
+    <section id="comprehension" class="section">
+      <h2>Comprehension</h2>
+      <p>
+        List comprehension merupakan bentuk penulisan singkat dalam Python yang digunakan untuk membangun list baru berdasarkan proses iterasi dan/atau kondisi tertentu. Struktur ini memungkinkan pembentukan list dilakukan dalam satu baris dengan pola yang teratur. 
+      </p>
+      <pre><code>genap = [x for x in range(10) if x % 2 == 0]</code></pre>
+    </section>
+
+    <section id="fungsi" class="section">
+      <h2>Fungsi</h2>
+      <p>
+        Fungsi adalah blok kode yang dapat digunakan kembali untuk menjalankan tugas tertentu. Fungsi membantu agar program lebih terstruktur, efisien, dan mudah dipahami. Fungsi didefinisikan dengan kata kunci 'def', diikuti nama fungsi dan tanda kurung ().
+      </p>
+      <pre><code>def tambah(a, b):
+    return a + b</code></pre>
+    </section>
+
+    <section id="dictionary" class="section">
+      <h2>Dictionary</h2>
+      <p>
+        Dictionary (dict) pada Python adalah salah satu tipe data bawaan yang digunakan untuk menyimpan data dalam bentuk pasangan key–value (kunci–nilai).
+      </p>
+      <pre><code>data = {
+  "nama": "Ani",
+  "umur": 20
+}</code></pre>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
